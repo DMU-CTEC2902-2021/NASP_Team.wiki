@@ -1,2 +1,4 @@
 Role: Developer Role
 In my group we have 2 Developers, Myself and Nazib. My role is Developing the Code for the app.
+
+As developers, we would be required to push and commit all the work we have created time to time, this would allow the flow of our project to work better. Me and my team member would be working equally to make sure work is split out evenly. We are currently working on a design which have been created by our Analyst/Coordinators which are Shah and Alamin. During the process of this, we would need to comment the code so if we need to back any changes later, we can do easily. Each time, new code would be pushed and synced onto github so other can see what we have done so far. 

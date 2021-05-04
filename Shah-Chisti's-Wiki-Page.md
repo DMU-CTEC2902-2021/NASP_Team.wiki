@@ -4,3 +4,4 @@ I will be planning the system with a partner of mine from my group. We will be d
 Alamin Uddin who is my partner will be creating the use case which shows the different people who are interacting with the system and also the different thing they can do, he is also doing a UI Diagram which shows how the system should look which should help the developers to make the system and give them an expectation of how it should look at then end, changes are also to be expected.
 
 I will coordinate the developers on how the system should be, if they need any help to understand the system i am there to help and show them the way with help of my partner. I alongside my partner we are also in control of making sure the files on GitHub are well maintained so its easy to navigate around and find everything. 
+https://cdn.discordapp.com/attachments/813087122931712022/815997211367178290/unknown.png

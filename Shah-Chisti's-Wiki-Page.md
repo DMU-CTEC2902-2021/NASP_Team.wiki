@@ -19,3 +19,6 @@ https://cdn.discordapp.com/attachments/813087122931712022/839163911050887209/unk
 
 6. This link shows our Happy Path/Alternate Path:
 https://cdn.discordapp.com/attachments/813087122931712022/839164304153640971/Advanced_Programming_-_Happy_Path.docx
+
+7. This link shows our ERD:
+https://cdn.discordapp.com/attachments/813087122931712022/839184928385531944/unknown.png

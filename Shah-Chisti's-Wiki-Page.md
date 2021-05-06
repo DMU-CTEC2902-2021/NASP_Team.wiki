@@ -22,3 +22,6 @@ https://cdn.discordapp.com/attachments/813087122931712022/839164304153640971/Adv
 
 7. This link shows our ERD:
 https://cdn.discordapp.com/attachments/813087122931712022/839184928385531944/unknown.png
+
+8. This link shows our Issue List:
+https://cdn.discordapp.com/attachments/813087122931712022/839913492207239209/Issue_List.docx

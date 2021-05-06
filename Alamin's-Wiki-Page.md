@@ -13,7 +13,7 @@ These are documents we have created:
 
 - Use Case Diagram: https://cdn.discordapp.com/attachments/813087122931712022/815997211367178290/unknown.png
 
-- Use Case Description: https://cdn.discordapp.com/attachments/813087122931712022/839166822430539816/UC_Description_-_Advanced_Programming.docx
+- Use Case Description: https://cdn.discordapp.com/attachments/813087122931712022/839870846222860368/UC_Description_-_Advanced_Programming.docx
 
 - Class Diagram: https://cdn.discordapp.com/attachments/813087122931712022/839163911050887209/unknown.png
 

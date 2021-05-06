@@ -10,7 +10,7 @@ I will coordinate the developers on how the system should be, if they need any h
 2. This link shows our User Interface Diagram:
 https://cdn.discordapp.com/attachments/813087122931712022/839164092450209812/User_Interface_-_soccer.pptx
 
-3. This link shows our Use Case Description: https://cdn.discordapp.com/attachments/813087122931712022/839166822430539816/UC_Description_-_Advanced_Programming.docx
+3. This link shows our Use Case Description: https://cdn.discordapp.com/attachments/813087122931712022/839870846222860368/UC_Description_-_Advanced_Programming.docx
 
 4. This link shows our System Context: https://cdn.discordapp.com/attachments/813087122931712022/839164302049017937/Advanced_Programming_-_System_Context.docx
 

@@ -24,3 +24,5 @@ These are documents we have created:
 - Happy Path: https://cdn.discordapp.com/attachments/813087122931712022/839164304153640971/Advanced_Programming_-_Happy_Path.docx
 
 - ERD: https://cdn.discordapp.com/attachments/813087122931712022/839184928385531944/unknown.png
+
+- Issue List: https://cdn.discordapp.com/attachments/813087122931712022/839913492207239209/Issue_List.docx
